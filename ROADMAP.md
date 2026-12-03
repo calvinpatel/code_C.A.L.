@@ -38,7 +38,7 @@ flowchart LR
     P2 --> SP["Scientific Python"] --> P4
     NP{{"NotePilot ✅"}}
     P3 -.- NP
-    SP -.- AR{{"Dendrometer"}}
+    SP -.- AR{{"Dendrometer ✅"}}
     P3 -.- TM{{"TrialMatch"}}
     P3 -.- PR{{"Prelude"}}
     AR -.- P4
@@ -85,6 +85,7 @@ Goal: production fluency in the numerical stack behind scientific software and e
 - ✅ **NumPy** (Nov 2026) — arrays, vectorization, broadcasting
 - ✅ **SciPy** (Nov 2026) — statistics, spatial data structures
 - ✅ **Visualization** (Nov 2026) — matplotlib, interactive 3D plotting
+- ⬜ **Large-Scale Neuro Data** — chunked cloud formats, BossDB via intern, CloudVolume, MICrONS neuron skeletons; applied in Dendrometer v2
 
 ## Phase 3 — AI / LLM Integration
 
@@ -110,7 +111,7 @@ Goal: move from integrating models to training and adapting them. A shared found
 ```
 
 - ⬜ **PyTorch Fundamentals** — tensors, autograd, training loops, datasets and data loaders, MLOps basics
-- ⬜ **4A: Imaging & Scientific ML** — image processing and segmentation, large volumetric datasets (chunked cloud formats, BossDB via `intern`, CloudVolume), Dendrometer v2 on EM-derived MICrONS neuron skeletons, a learned neuron-tracing model
+- ⬜ **4A: Imaging & Scientific ML** — image processing and segmentation, a learned neuron-tracing model
 - ⬜ **4B: Clinical NLP** — clinical text processing (negation, entity extraction, de-identification), parameter-efficient fine-tuning, and when fine-tuning beats prompting
 
 ---
