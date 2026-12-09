@@ -24,7 +24,7 @@ I build AI and scientific software for health and neuroscience. I've written Pyt
 | Project | What it is | Status |
 |---|---|---|
 | **[NotePilot](https://github.com/calvinpatel/notepilot)** | Clinical SOAP-note summarizer built as a staged LLM pipeline, with an evaluation harness (synthetic adversarial cases such as a planted penicillin contraindication, severity-triaged failures) and a results dashboard. <!-- add live demo URL at launch --> | ✅ Complete |
-| **Dendrometer** | Neuron morphology toolkit: parses SWC reconstructions, computes tree-based morphometrics (length, branching, Sholl analysis) validated against published reference measurements, and serves an interactive 3D viewer. | ⬜ Next |
+| **[Dendrometer](https://github.com/calvinpatel/dendrometer)** | Neuron morphology toolkit: parses SWC reconstructions, computes tree-based morphometrics (length, branching, Sholl analysis) validated against published reference measurements, and serves an interactive 3D viewer. | ✅ Complete |
 | **TrialMatch** | Clinical-trial matching agent: a bounded retrieval loop feeds a fixed evaluation stage that scores each eligibility criterion as met, failed, or unknown, then ranks trials by actionability. | ⬜ Planned |
 | **Prelude** | Pre-visit clinical intake: a free-text complaint drives a tailored questionnaire and produces a structured history summary for the clinician. Safety-critical logic is deterministic; the LLM is limited to constrained classification and grounded summarization. | ⬜ Planned |
 
@@ -85,7 +85,7 @@ Goal: production fluency in the numerical stack behind scientific software and e
 - ✅ **NumPy** (Nov 2026) — arrays, vectorization, broadcasting
 - ✅ **SciPy** (Nov 2026) — statistics, spatial data structures
 - ✅ **Visualization** (Nov 2026) — matplotlib, interactive 3D plotting
-- ⬜ **Large-Scale Neuro Data** — chunked cloud formats, BossDB via intern, CloudVolume, MICrONS neuron skeletons; applied in Dendrometer v2
+- 🔄 **Large-Scale Neuro Data** — chunked cloud formats, BossDB via intern, CloudVolume, MICrONS neuron skeletons; applied in Dendrometer v2
 
 ## Phase 3 — AI / LLM Integration
 
@@ -93,7 +93,7 @@ Goal: build AI-powered products by integrating, orchestrating, and evaluating ex
 
 - ✅ **Prompt Engineering + LLM APIs** (Sep 2026) — system prompts, few-shot, chain-of-thought, templates; streaming, tool use, structured outputs, multi-turn conversations, token and cost management
 - ✅ **Evals & LLM Testing** (Sep 2026) — eval design, adversarial test corpora, LLM-as-judge and its failure modes, severity triage, regression evals
-- 🔄 **Agentic Development with Claude Code** — the agent loop and context management, plan-then-verify workflow, CLAUDE.md and project rules, skills, hooks and permissions, MCP servers as a user, subagents and parallel sessions
+- ✅ **Agentic Development with Claude Code** (Dec 2026) — the agent loop and context management, plan-then-verify workflow, CLAUDE.md and project rules, skills, hooks and permissions, MCP servers as a user, subagents and parallel sessions
 - ⬜ **Embeddings & Vector Databases** — embeddings, semantic search, pgvector and Chroma, RAG vs. fine-tuning vs. long context
 - ⬜ **Retrieval-Augmented Generation** — ingestion, chunking, hybrid search, reranking, citations, retrieval evaluation
 - ⬜ **Agents + MCP** — tool-using agents, planning, ReAct, multi-agent systems, agent evaluation, building MCP servers; a survey of LangChain and LangGraph
