@@ -14,6 +14,7 @@ dependencies = [
     "intern>=1.4.2",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
+    "pandas>=2.3.3",
     "plotly>=7.2.0",
     "psycopg[binary]>=3.3.4",
     "pyjwt>=2.13.0",
