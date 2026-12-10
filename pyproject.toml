@@ -6,6 +6,7 @@ dependencies = [
     "alembic>=1.18.5",
     "anthropic>=1.7.0",
     "bcrypt>=5.0.0",
+    "caveclient>=8.3.0",
     "cloud-volume>=12.16.2",
     "fastapi[standard]>=0.139.0",
     "httpx>=0.28.1",
