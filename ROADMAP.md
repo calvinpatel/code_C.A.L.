@@ -85,7 +85,7 @@ Goal: production fluency in the numerical stack behind scientific software and e
 - ✅ **NumPy** (Nov 2026) — arrays, vectorization, broadcasting
 - ✅ **SciPy** (Nov 2026) — statistics, spatial data structures
 - ✅ **Visualization** (Nov 2026) — matplotlib, interactive 3D plotting
-- 🔄 **Large-Scale Neuro Data** — chunked cloud formats, BossDB via intern, CloudVolume, MICrONS neuron skeletons; applied in Dendrometer v2
+- ✅ **Large-Scale Neuro Data** (Dec 2026) — chunked cloud formats, BossDB via intern, CloudVolume, MICrONS neuron skeletons; applied in Dendrometer v2
 
 ## Phase 3 — AI / LLM Integration
 
@@ -110,7 +110,7 @@ Goal: move from integrating models to training and adapting them. A shared found
   ML                         & fine-tuning
 ```
 
-- ⬜ **PyTorch Fundamentals** — tensors, autograd, training loops, datasets and data loaders, MLOps basics
+- 🔄 **PyTorch Fundamentals** — tensors, autograd, training loops, datasets and data loaders, MLOps basics
 - ⬜ **4A: Imaging & Scientific ML** — image processing and segmentation, a learned neuron-tracing model
 - ⬜ **4B: Clinical NLP** — clinical text processing (negation, entity extraction, de-identification), parameter-efficient fine-tuning, and when fine-tuning beats prompting
 
