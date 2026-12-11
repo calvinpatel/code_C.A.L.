@@ -39,3 +39,6 @@ htmlcov/
 
 *.zarr/
 *.cv/
+
+practice/experiments/neurodata/L07_pipeline/results/
+practice/experiments/neurodata/L07_pipeline/cache/
