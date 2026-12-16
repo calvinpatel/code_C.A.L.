@@ -35,7 +35,7 @@ I build AI and scientific software for health and neuroscience. I've written Pyt
 ```mermaid
 flowchart LR
     P1["Python Core ✅"] --> P2["Web Foundations ✅"] --> P3["AI / LLM Integration"] --> P4["Applied ML"]
-    P2 --> SP["Scientific Python"] --> P4
+    P2 --> SP["Scientific Python ✅"] --> P4
     NP{{"NotePilot ✅"}}
     P3 -.- NP
     SP -.- AR{{"Dendrometer ✅"}}
@@ -132,4 +132,4 @@ Goal: move from integrating models to training and adapting them. A shared found
 
 ---
 
-*Last updated: November 2026*
+*Last updated: December 2026*
