@@ -30,6 +30,15 @@ I build AI and scientific software for health and neuroscience. I've written Pyt
 
 ---
 
+## Open Source
+
+Contributions to libraries I used for large-scale neuroscience data. cloud-files is the storage layer under CloudVolume, which reads connectomics datasets such as MICrONS.
+
+- ✅ **[seung-lab/cloud-files #141](https://github.com/seung-lab/cloud-files/pull/141)** — merged fix. Shuts the library's worker-process pool down cleanly at exit, which removes a leaked-semaphore warning, and adds the first test of its parallel path.
+- ✅ **[seung-lab/cloud-files #140](https://github.com/seung-lab/cloud-files/issues/140)** — bug report. Diagnosed a hang on macOS in parallel downloads: a forked worker process crashed during a hostname lookup and left the caller waiting. Fixed by the maintainer in version 6.7.0.
+
+---
+
 ## Progress at a glance
 
 ```mermaid
