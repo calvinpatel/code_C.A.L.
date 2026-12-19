@@ -32,9 +32,11 @@ I build AI and scientific software for health and neuroscience. I've written Pyt
 
 ## Open Source
 
-Contributions to libraries I used for large-scale neuroscience data. cloud-files is the storage layer under CloudVolume, which reads connectomics datasets such as MICrONS.
+Contributions to libraries I used for large-scale neuroscience data. intern is the Python client for BossDB, the neuroscience data archive at JHU APL. cloud-files is the storage layer under CloudVolume, which reads connectomics datasets such as MICrONS.
 
-- ✅ **[seung-lab/cloud-files #141](https://github.com/seung-lab/cloud-files/pull/141)** — merged fix. Shuts the library's worker-process pool down cleanly at exit, which removes a leaked-semaphore warning, and adds the first test of its parallel path.
+- ✅ **[jhuapl-boss/intern #122](https://github.com/jhuapl-boss/intern/pull/122)** — merged fix. `voxel_size` now reports the voxel size of the requested resolution level; before the first read it reported full resolution at every level. Closes an issue open since July 2024.
+- ✅ **[jhuapl-boss/intern #124](https://github.com/jhuapl-boss/intern/pull/124)** — merged CI fix. Lets the Slack notification step fail without failing the test job, so pull requests from forks can pass.
+- ✅ **[seung-lab/cloud-files #141](https://github.com/seung-lab/cloud-files/pull/141)** — merged fix, released in 6.7.1. Shuts the library's worker-process pool down cleanly at exit, which removes a leaked-semaphore warning, and adds the first test of its parallel path.
 - ✅ **[seung-lab/cloud-files #140](https://github.com/seung-lab/cloud-files/issues/140)** — bug report. Diagnosed a hang on macOS in parallel downloads: a forked worker process crashed during a hostname lookup and left the caller waiting. Fixed by the maintainer in version 6.7.0.
 
 ---
