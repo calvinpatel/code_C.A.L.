@@ -1,0 +1,3 @@
+{"ran_at": "2026-12-22T14:09:27.226517", "seed": 0, "hidden": 8, "lr": 0.1, "batch_size": 256, "epochs": 10, "device": "mps", "best_epoch": 1, "best_val_loss": 0.11571687459945679, "val_acc": 0.9684569239616394, "seconds": 3.9385709590278566}
+{"ran_at": "2026-12-22T14:11:06.638790", "seed": 1, "hidden": 8, "lr": 0.1, "batch_size": 256, "epochs": 10, "device": "mps", "best_epoch": 1, "best_val_loss": 0.11267192661762238, "val_acc": 0.9712049961090088, "seconds": 3.355902750045061}
+{"ran_at": "2026-12-22T14:11:39.930317", "seed": 2, "hidden": 8, "lr": 0.1, "batch_size": 256, "epochs": 10, "device": "mps", "best_epoch": 1, "best_val_loss": 0.11339264363050461, "val_acc": 0.9700698852539062, "seconds": 3.1241861659800634}
