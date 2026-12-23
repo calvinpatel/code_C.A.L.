@@ -121,8 +121,8 @@ Goal: move from integrating models to training and adapting them. A shared found
   ML                         & fine-tuning
 ```
 
-- 🔄 **PyTorch Fundamentals** — tensors, autograd, training loops, datasets and data loaders, MLOps basics
-- ⬜ **4A: Imaging & Scientific ML** — image processing and segmentation, a learned neuron-tracing model
+- ✅ **PyTorch Fundamentals** (December 2026) — tensors, autograd, training loops, datasets and data loaders, MLOps basics
+- 🔄 **4A: Imaging & Scientific ML** — image processing and segmentation, a learned neuron-tracing model
 - ⬜ **4B: Clinical NLP** — clinical text processing (negation, entity extraction, de-identification), parameter-efficient fine-tuning, and when fine-tuning beats prompting
 
 ---
