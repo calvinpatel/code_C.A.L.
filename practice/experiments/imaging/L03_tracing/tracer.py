@@ -11,6 +11,11 @@ img, truth = take_picture()
 smooth = ndimage.gaussian_filter(img.astype(float), 0.8)
 mask = smooth > 100                                # L02's best pair: sigma 0.8, cut 100
 
+labels, n = ndimage.label(mask, structure=np.ones((3, 3)))   # number the pieces
+keep = np.bincount(labels.ravel()) >= 20                     # which pieces have 20+ pixels?
+keep[0] = False                                              # piece 0 is the background
+mask = keep[labels]
+
 corners = np.ones((3, 3))                          # corner neighbours count as touching
 line = skeletonize(mask)                           # (64, 64) True / False: the centreline
 print("pixels:", mask.sum(), "->", line.sum())
