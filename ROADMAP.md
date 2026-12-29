@@ -24,7 +24,8 @@ I build AI and scientific software for health and neuroscience. I've written Pyt
 | Project | What it is | Status |
 |---|---|---|
 | **[NotePilot](https://github.com/calvinpatel/notepilot)** | Clinical SOAP-note summarizer built as a staged LLM pipeline, with an evaluation harness (synthetic adversarial cases such as a planted penicillin contraindication, severity-triaged failures) and a results dashboard. <!-- add live demo URL at launch --> | ✅ Complete |
-| **[Dendrometer](https://github.com/calvinpatel/dendrometer)** | Neuron morphology toolkit: parses SWC reconstructions, computes tree-based morphometrics (length, branching, Sholl analysis) validated against published reference measurements, and serves an interactive 3D viewer. | ✅ Complete |
+| **[Dendrometer](https://github.com/calvinpatel/dendrometer)** | Neuron morphology toolkit: parses SWC reconstructions, computes tree-based morphometrics (length, branching, Sholl analysis) validated against published reference measurements, and serves an interactive 3D viewer. Version 2 takes 2,158 hand-corrected MICrONS neurons and measures how far each one's first public reconstruction was from its corrected one. | ✅ Complete |
+| **Dendrograph** | Neuron-tracing model: a trained segmentation network turns a 3D microscope image of a neuron into an SWC reconstruction. Compared with a classical baseline on held-out neurons, and scored against hand-made traces using Dendrometer. | 🔄 In progress |
 | **TrialMatch** | Clinical-trial matching agent: a bounded retrieval loop feeds a fixed evaluation stage that scores each eligibility criterion as met, failed, or unknown, then ranks trials by actionability. | ⬜ Planned |
 | **Prelude** | Pre-visit clinical intake: a free-text complaint drives a tailored questionnaire and produces a structured history summary for the clinician. Safety-critical logic is deterministic; the LLM is limited to constrained classification and grounded summarization. | ⬜ Planned |
 
@@ -52,7 +53,8 @@ flowchart LR
     SP -.- AR{{"Dendrometer ✅"}}
     P3 -.- TM{{"TrialMatch"}}
     P3 -.- PR{{"Prelude"}}
-    AR -.- P4
+    AR -.- DG{{"Dendrograph"}}
+    P4 -.- DG
 ```
 
 ---
@@ -122,7 +124,7 @@ Goal: move from integrating models to training and adapting them. A shared found
 ```
 
 - ✅ **PyTorch Fundamentals** (December 2026) — tensors, autograd, training loops, datasets and data loaders, MLOps basics
-- ✅ **4A: Imaging & Scientific ML** (December 2026) — image processing and segmentation, a learned neuron-tracing model
+- ✅ **4A: Imaging & Scientific ML** (December 2026) — image filtering, segmentation metrics, convolutional networks and U-Nets, mask to SWC tracing, tiled prediction; applied next in Dendrograph
 - ⬜ **4B: Clinical NLP** — clinical text processing (negation, entity extraction, de-identification), parameter-efficient fine-tuning, and when fine-tuning beats prompting
 
 ---
