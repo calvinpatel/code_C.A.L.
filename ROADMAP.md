@@ -26,8 +26,9 @@ I build AI and scientific software for health and neuroscience. I've written Pyt
 | **[NotePilot](https://github.com/calvinpatel/notepilot)** | Clinical SOAP-note summarizer built as a staged LLM pipeline, with an evaluation harness (synthetic adversarial cases such as a planted penicillin contraindication, severity-triaged failures) and a results dashboard. <!-- add live demo URL at launch --> | ✅ Complete |
 | **[Dendrometer](https://github.com/calvinpatel/dendrometer)** | Neuron morphology toolkit: parses SWC reconstructions, computes tree-based morphometrics (length, branching, Sholl analysis) validated against published reference measurements, and serves an interactive 3D viewer. Version 2 takes 2,158 hand-corrected MICrONS neurons and measures how far each one's first public reconstruction was from its corrected one. | ✅ Complete |
 | **Dendrograph** | Neuron-tracing model: a trained segmentation network turns a 3D microscope image of a neuron into an SWC reconstruction. Compared with a classical baseline on held-out neurons, and scored against hand-made traces using Dendrometer. | 🔄 In progress |
-| **TrialMatch** | Clinical-trial matching agent: a bounded retrieval loop feeds a fixed evaluation stage that scores each eligibility criterion as met, failed, or unknown, then ranks trials by actionability. | ⬜ Planned |
 | **Prelude** | Pre-visit clinical intake: a free-text complaint drives a tailored questionnaire and produces a structured history summary for the clinician. Safety-critical logic is deterministic; the LLM is limited to constrained classification and grounded summarization. | ⬜ Planned |
+| **Criteria Met** | Prior-authorization documentation checker: reads a synthetic patient chart and a payer's public coverage policy, then reports whether each requirement is met, failed, or unknown, with the chart passage behind each verdict and a list of documentation gaps. It never submits a request or decides medical necessity. | ⬜ Planned |
+| **Night Float** | Simulated-patient trainer for medical students: the AI plays an emergency patient by voice, the student takes the history, and the session is scored on history items covered, red-flag questions asked, and the diagnosis and next step. Version 2 becomes a timed emergency-department shift with several patients at once. | ⬜ Planned |
 
 ---
 
@@ -51,7 +52,8 @@ flowchart LR
     NP{{"NotePilot ✅"}}
     P3 -.- NP
     SP -.- AR{{"Dendrometer ✅"}}
-    P3 -.- TM{{"TrialMatch"}}
+    P3 -.- CM{{"Criteria Met"}}
+    P3 -.- NF{{"Night Float"}}
     P3 -.- PR{{"Prelude"}}
     AR -.- DG{{"Dendrograph"}}
     P4 -.- DG
